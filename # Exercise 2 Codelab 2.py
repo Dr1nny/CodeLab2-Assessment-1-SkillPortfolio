@@ -9,7 +9,7 @@ JOKE_FILE = "randomJokes.txt"# name of the text file with jokes
 #Function Keys Section
 def loadJokes():#Loads the joke from "randomJokes.txt"
     # Build the full path to the file that sits next to this .py file
-    joke_folder = os.path.dirname(os.path.abspath(__file__))a
+    joke_folder = os.path.dirname(os.path.abspath(__file__))
     path = os.path.join(joke_folder, JOKE_FILE)
 
     jokes = []# will hold (setup, punchline) pairs
